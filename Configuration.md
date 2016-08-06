@@ -28,3 +28,7 @@ when 'staging','production'
   }
 end
 ```
+
+**AMQP Connection**
+
+The example back on the homepage shows an app that is connecting to RabbitMQ on the localhost. For RabbitMQ Bigwig on Heroku, you need to specify the publish and subscribe urls separately using `amqp_connection_submitter` and `amqp_connection_worker` as in the example above. If you use another RabbitMQ cloud service that has only a single url for both publishing and subscribing, use the `amqp_connection` option. The `amqp_connection`, `amqp_connection_submitter`, and `amqp_connection_worker` options all take either an amqp connection hash or a url string, as specified by the amqp gem in the connect method.
