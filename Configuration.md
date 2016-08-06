@@ -40,9 +40,11 @@ The `carousels` option in the configuration lists work queues. In our example, d
 **Work Queue Options**
 
 *prefetch_count*
+
 The number of jobs ConeyIsland will push to a worker without receiving an ack. If you have a queue where you really don't want jobs to be interleaved in the EventMachine reactor, set prefetch count to 1. That ensures that the worker only has one job at a time. If interleaving is OK and you have lots of short jobs, up the prefetch count to remove network latency between requests.
 
 *worker_count*
+
 The number of worker processes ConeyIsland will start when you invoke a worker. This is handy for environments like Heroku where you can't control multiple processes with God or Monit, and yet you want to take advantage of all the CPUs. The parent worker checks on children periodically and restarts if they've quit.
 
 ##Logging
