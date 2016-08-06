@@ -29,7 +29,7 @@ person = Person.first
 person.refresh_social_profile_async(facebook_only: true)
 ```
 
-See more options for submitting jobs.
+See [[more|Submitting Jobs]] options for submitting jobs.
 
 ## Install It
 
