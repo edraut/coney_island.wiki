@@ -39,6 +39,32 @@ In your gemfile
 gem 'coney_island'
 ```
 
+## Configure It
+
+```ruby
+ConeyIsland.config = {
+    amqp_connection: {host: '127.0.0.1'},
+    carousels: {
+      default: { prefetch_count: 3 },
+      cyclone: { prefetch_count: 3 },
+      boardwalk: { prefetch_count: 1, worker_count: 2 }
+    },
+    log_level: 0,
+    log: 'log/coney_island.log',
+    notifier_service: 'Honeybadger'
+  }
+```
+
+For a detailed explanation of configuration options, see [[here|Configuration]].
+
+Don't forget that RabbitMQ has an awesome web dashboard that runs on your server so you can see what's going on with your jobs.
+
+**Install RabbitMQ**
+
+This is dependent on your environment. For Mac OSX we use homebrew, which makes installation super-simple. `bash brew install rabbitmq`. On Heroku we use RabbitMQ Bigwig, which can be installed like any other add-on for Heroku. If you're on EC2, see [[here|http://www.rabbitmq.com/ec2.html]]. General instructions can be found [[here|http://www.rabbitmq.com/download.html]].
+
+nb. Once you've installed RabbitMQ, you need to put the connection info in your ConeyIsland config as shown [[here|Configuration]]. For a vanilla, local installation, the line in the config example above works. For other environments see [[here|Configuration]].
+
 ## All the Things
 * [[Submitting Jobs|Submitting Jobs]]
 * [[Configuration|Configuration]]
