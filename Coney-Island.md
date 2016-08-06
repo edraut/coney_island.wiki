@@ -40,8 +40,8 @@ gem 'coney_island'
 ```
 
 ## All the Things
-[[Submitting Jobs|Submitting Jobs]]
-[[Configuration|Configuration]]
-[[Caching Jobs|Caching Jobs]]
-[[ActiveJob|ActiveJob]]
+* [[Submitting Jobs|Submitting Jobs]]
+* [[Configuration|Configuration]]
+* [[Caching Jobs|Caching Jobs]]
+* [[ActiveJob|ActiveJob]]
 
