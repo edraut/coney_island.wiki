@@ -65,6 +65,10 @@ This is dependent on your environment. For Mac OSX we use homebrew, which makes 
 
 nb. Once you've installed RabbitMQ, you need to put the connection info in your ConeyIsland config as shown [[here|Configuration]]. For a vanilla, local installation, the line in the config example above works. For other environments see [[here|Configuration]].
 
+## ActiveJob
+
+Yep, ConeyIsland has a built-in ActiveJob adapter, so if ActiveJob excites you, go for it.
+
 ## All the Things
 * [[Submitting Jobs|Submitting Jobs]]
 * [[Configuration|Configuration]]
