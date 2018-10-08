@@ -1,4 +1,4 @@
-##Detailed Configuration Example
+## Detailed Configuration Example
 ```ruby
 case Rails.env
 when 'development'
@@ -29,7 +29,7 @@ when 'staging','production'
 end
 ```
 
-##AMQP Connection
+## AMQP Connection
 
 The example back on the homepage shows an app that is connecting to RabbitMQ on the localhost. For RabbitMQ Bigwig on Heroku, you need to specify the publish and subscribe urls separately using `amqp_connection_submitter` and `amqp_connection_worker` as in the example above. If you use another RabbitMQ cloud service that has only a single url for both publishing and subscribing, use the `amqp_connection` option. The `amqp_connection`, `amqp_connection_submitter`, and `amqp_connection_worker` options all take either an amqp connection hash or a url string, as specified by the amqp gem in the connect method.
 
@@ -47,8 +47,8 @@ The number of jobs ConeyIsland will push to a worker without receiving an ack. I
 
 The number of worker processes ConeyIsland will start when you invoke a worker. This is handy for environments like Heroku where you can't control multiple processes with God or Monit, and yet you want to take advantage of all the CPUs. The parent worker checks on children periodically and restarts if they've quit.
 
-##Logging
+## Logging
 The `log` option takes either a file path or an IO object. It creates a ruby Logger using the provided file/IO info. You can set the log level for the Logger instance using the `log_level` option.
 
-##Notification Services
+## Notification Services
 You can optionally send errors in job code to BugSnag, HoneyBadger, or Airbrake. Specify one of those names in the `notifier_service` option.
